@@ -1,0 +1,222 @@
+/* =======================================
+   Customer Pages Styles
+   ======================================= */
+
+/* -- Dashboard -- */
+.greeting-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.greeting-title {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.greeting-sub {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.account-chip {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1rem;
+}
+
+.account-label {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.account-number {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 0.9rem;
+  color: var(--accent-green);
+  letter-spacing: 0.08em;
+}
+
+/* -- Balance Card -- */
+.balance-card {
+  background: linear-gradient(135deg, #0f3460 0%, #16213e 60%, #1a1a2e 100%);
+  border: 1px solid rgba(233, 69, 96, 0.2);
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.balance-card::before {
+  content: '💳';
+  position: absolute;
+  font-size: 8rem;
+  opacity: 0.04;
+  top: -20px;
+  right: -20px;
+}
+
+.balance-label {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.5rem;
+}
+
+.balance-amount {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.75rem;
+}
+
+.balance-status { margin-top: 0.5rem; }
+
+/* -- Quick Actions -- */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.action-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  text-decoration: none;
+  transition: all var(--transition);
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-red);
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.15);
+}
+
+.action-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.action-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 640px) {
+  .quick-actions { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* -- Transaction Form Pages -- */
+.transaction-page {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.transaction-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.transaction-icon {
+  font-size: 3.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.transaction-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+
+.transaction-subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.current-balance-info {
+  background: rgba(15, 52, 96, 0.3);
+  border: 1px solid rgba(15, 52, 96, 0.6);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.balance-info-label {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.balance-info-value {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1.1rem;
+  color: var(--accent-green);
+  font-weight: 600;
+}
+
+/* -- Success / Error states -- */
+.result-card {
+  text-align: center;
+  padding: 2.5rem;
+}
+
+.result-icon { font-size: 4rem; margin-bottom: 1rem; }
+
+.result-amount {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.result-amount.success { color: var(--accent-green); }
+.result-amount.error   { color: var(--accent-red);   }
+
+.result-detail {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.result-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+/* -- Empty state -- */
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: var(--text-muted);
+}
+
+.empty-state span { font-size: 3rem; display: block; margin-bottom: 0.75rem; }
